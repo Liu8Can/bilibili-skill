@@ -1,0 +1,7 @@
+interface:
+  display_name: "Bilibili Download"
+  short_description: "Download Bilibili subtitles, video, audio, and covers."
+  default_prompt: "Use $bilibili-download to download subtitles, video, audio, or covers from a Bilibili link with BBDown."
+
+policy:
+  allow_implicit_invocation: true
